@@ -55,7 +55,7 @@ llmops/
 
 ```
 
-Upload Document → Chunk Text → Generate Embeddings →Evaluate in nagsmith-> Store in FAISS → Query → Retrieve Relevant Chunks → Generate Answer
+Upload Document → Chunk Text → Generate Embeddings →Evaluate in langsmith-> Store in FAISS → Query → Retrieve Relevant Chunks → Generate Answer
 
 ````
 
