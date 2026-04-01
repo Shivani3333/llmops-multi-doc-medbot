@@ -1,0 +1,11 @@
+{"timestamp": "2026-03-31T04:08:41.475492Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2026-03-31T04:08:41.475492Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2026-03-31T04:08:41.475492Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_G2...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2026-03-31T04:08:41.475492Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": [], "timestamp": "2026-03-31T04:08:41.478802Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20260331_093841_f32b2c0c", "temp_dir": "data\\session_20260331_093841_f32b2c0c", "faiss_dir": "faiss_index\\session_20260331_093841_f32b2c0c", "sessionized": true, "timestamp": "2026-03-31T04:08:41.480812Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "C:/Users/SHIVANI/Downloads/internship/llmops/data/disease.txt", "saved_as": "data\\session_20260331_093841_f32b2c0c\\9db04d4b.txt", "timestamp": "2026-03-31T04:08:41.480812Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2026-03-31T04:08:41.480812Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 1018, "chunk_size": 200, "overlap": 20, "timestamp": "2026-03-31T04:08:41.491089Z", "level": "info", "event": "Documents split"}
+{"error": "'embedding_model'", "timestamp": "2026-03-31T04:08:41.491089Z", "level": "error", "event": "Error loading embedding model"}
+{"error": "Error in [c:\\Users\\SHIVANI\\Downloads\\internship\\llmops\\multi_doc_chat\\utils\\model_loader.py] at line [78] | Message: Failed to load embedding model\nTraceback:\nTraceback (most recent call last):\n  File \"c:\\Users\\SHIVANI\\Downloads\\internship\\llmops\\multi_doc_chat\\utils\\model_loader.py\", line 78, in load_embeddings\n    model_name = self.config[\"embedding_model\"][\"model_name\"]\n                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\nKeyError: 'embedding_model'\n", "timestamp": "2026-03-31T04:08:41.492972Z", "level": "error", "event": "Failed to build retriever"}
